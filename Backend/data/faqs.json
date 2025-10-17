@@ -1,0 +1,17 @@
+[
+  {
+    "q": "What is your return policy?",
+    "a": "You can return most items within 30 days of receipt for a full refund.",
+    "tags": ["returns","policy"]
+  },
+  {
+    "q": "How long does shipping take?",
+    "a": "Standard shipping typically takes 5-7 business days.",
+    "tags": ["shipping","delivery"]
+  },
+  {
+    "q": "How can I track my order?",
+    "a": "You will receive a tracking number by email once your order ships.",
+    "tags": ["tracking","order"]
+  }
+]
